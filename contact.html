@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Il était une fois — Nous trouver</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-row">
+      <div class="brand"><div class="logo">✂️ <span>Il était une fois</span></div></div>
+      <nav class="nav"><a href="index.html">Accueil</a><a href="tarifs.html">Tarifs</a><a href="contact.html">Nous trouver</a></nav>
+      <a class="call-btn" href="tel:+33383272939">📞 03 83 27 29 39</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container contact-grid">
+        <div>
+          <h1>Nous trouver</h1>
+          <div class="info-block">
+            <span class="label">Adresse</span>
+            <p>59 Av. de la Libération<br>54520 Laxou</p>
+          </div>
+          <div class="info-block">
+            <span class="label">Téléphone</span>
+            <p><a href="tel:+33383272939">03 83 27 29 39</a></p>
+          </div>
+          <div class="info-block">
+            <span class="label">Horaires</span>
+            <p>Lundi · 14h – 19h<br>Mar – Ven · 9h – 19h<br>Samedi · 9h – 14h</p>
+          </div>
+          <div class="walkin">
+            <strong>Sans rendez-vous :</strong> venez directement pendant nos horaires d'ouverture, notre équipe vous accueille.
+          </div>
+        </div>
+
+        <div>
+          <h2>Une demande spéciale ?</h2>
+          <p style="color:var(--muted); margin-bottom:16px;">Coiffure événement, mariage, ou question — écrivez-nous, pas besoin pour une coupe classique.</p>
+          <form id="contact-form" class="form-card" novalidate action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="COLLE_TA_CLE_WEB3FORMS_ICI">
+            <input type="hidden" name="subject" value="Nouvelle demande — Il était une fois">
+            <input type="checkbox" name="botcheck" style="display:none">
+            <div class="form-row">
+              <input id="nom" name="nom" type="text" placeholder="Votre nom" required>
+              <input id="tel" name="tel" type="tel" placeholder="Téléphone" required>
+            </div>
+            <textarea id="msg" name="message" rows="4" placeholder="Décrivez votre demande (événement, question...)" required></textarea>
+
+            <div class="form-actions">
+              <button type="submit" class="btn primary">Envoyer</button>
+              <button type="button" id="clear-btn" class="btn ghost">Effacer</button>
+            </div>
+            <p id="form-msg" class="form-msg" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container"><p>© <span id="year"></span> Il était une fois</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
